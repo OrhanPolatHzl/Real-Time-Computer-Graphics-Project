@@ -55,7 +55,7 @@ The point is to build on a real-time 3D foundation without introducing a full ga
 | System | Implementation |
 | :-- | :-- |
 | Rendering | OpenGL 3.3 Core, GLSL vertex and fragment shaders |
-| Geometry | Procedural cube mesh, model/view/projection matrices |
+| Geometry | Cube mesh, model/view/projection matrices |
 | Level | Open arena, perimeter walls, boxes |
 | Camera | Mouse-controlled yaw/pitch, perspective projection |
 | Movement | WASD, delta time, acceleration smoothing |
