@@ -20,5 +20,3 @@ executable bundles, also include the applicable license notices from those
 distributions. The dependency licenses **do not change** the MIT license of
 the code authored in this repository.
 
-No Counter-Strike, Valve, or other proprietary game assets are included or
-affiliated with this project. The arena is procedural cube geometry.
