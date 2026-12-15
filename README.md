@@ -103,16 +103,6 @@ The point is to build on a real-time 3D foundation without introducing a full ga
 
 **To adjust the settings:** press **Q**, move the free cursor over the ImGui panel, change the values, then press **Q** again to resume first-person mouse-look.
 
-## Scene layout
-
-</div>
-
----
-
-<div align="center">
-  <img src="assets/layout.png" alt="Scene layout image" width="100%" />
-</div>
-
 ## Implemented Methods
 
 This project implements established computer graphics and real-time rendering techniques using Python, OpenGL 3.3, and GLSL.
